@@ -1,1 +1,11 @@
-
+{
+  "version_code": 1,
+  "version_name": "1.0.0-beta",
+  "super_lock": true,
+  "mandatory": true,
+  "update_url": "https://t.me/TheLoneSpiderDev/20",
+  "direct_url": "https://www.mediafire.com/file/h0ic3pjsezb9yk3/FixWhatsapp.apk/file",
+  "remote_link": "https://otg-adb-bridge.pages.dev",
+  "title": "تحديث إجباري جديد متوفر ⚠️",
+  "message": "يتوفر إصدار جديد من تطبيق ADB Tool. يلزم التحديث للمتابعة."
+}
